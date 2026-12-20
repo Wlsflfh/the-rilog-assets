@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-20",
   "logos": [
     {
       "key": "openai",
@@ -295,6 +295,58 @@
       "width": 447,
       "height": 447,
       "bytes": 9952,
+      "preserveOriginal": true
+    },
+    {
+      "key": "socar",
+      "displayName": "쏘카",
+      "source": "user-provided",
+      "suppliedAt": "2026-12-20",
+      "path": "logos/socar/b94305a2789d88534f2dbf088bc15a13564739d367ee51d9f3ac32005558eb87.png",
+      "sha256": "b94305a2789d88534f2dbf088bc15a13564739d367ee51d9f3ac32005558eb87",
+      "contentType": "image/png",
+      "width": 750,
+      "height": 400,
+      "bytes": 18548,
+      "preserveOriginal": true
+    },
+    {
+      "key": "musinsa",
+      "displayName": "무신사",
+      "source": "user-provided",
+      "suppliedAt": "2026-12-20",
+      "path": "logos/musinsa/45c78c27da1c37a947f9f5abc55ebf389adfa3e32e7e41e2a6901fd0a06e8d90.png",
+      "sha256": "45c78c27da1c37a947f9f5abc55ebf389adfa3e32e7e41e2a6901fd0a06e8d90",
+      "contentType": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 155246,
+      "preserveOriginal": true
+    },
+    {
+      "key": "channel",
+      "displayName": "채널톡",
+      "source": "user-provided",
+      "suppliedAt": "2026-12-20",
+      "path": "logos/channel/dfe958dbf392fbe1fba366d3a5081e4b5b047a93440ca99af4fe014525edc2e5.png",
+      "sha256": "dfe958dbf392fbe1fba366d3a5081e4b5b047a93440ca99af4fe014525edc2e5",
+      "contentType": "image/png",
+      "width": 849,
+      "height": 849,
+      "bytes": 119344,
+      "preserveOriginal": true
+    },
+    {
+      "key": "devsisters",
+      "displayName": "데브시스터즈",
+      "source": "user-provided",
+      "suppliedAt": "2026-12-20",
+      "path": "logos/devsisters/ec8bc1006d93fcdb3e82a6bb8e8a16d782dcd94cc13cf8c15375ee7992d98f91.png",
+      "sha256": "ec8bc1006d93fcdb3e82a6bb8e8a16d782dcd94cc13cf8c15375ee7992d98f91",
+      "contentType": "image/png",
+      "width": 280,
+      "height": 280,
+      "bytes": 10939,
       "preserveOriginal": true
     }
   ]
